@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer halo -->
+    <path
+        android:pathData="M54,25 A29,29 0 1,0 54,83 A29,29 0 1,0 54,25 Z"
+        android:fillColor="#6366F1"
+        android:fillAlpha="0.22" />
+    <!-- Soft contact shadow -->
+    <path
+        android:pathData="M54,32.5 A23.5,23.5 0 1,0 54,79.5 A23.5,23.5 0 1,0 54,32.5 Z"
+        android:fillColor="#000000"
+        android:fillAlpha="0.42" />
+    <!-- Dial disc -->
+    <path android:pathData="M54,30.5 A23.5,23.5 0 1,0 54,77.5 A23.5,23.5 0 1,0 54,30.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="33"
+                android:startY="32"
+                android:endX="75"
+                android:endY="76">
+                <item android:offset="0.0" android:color="#38BDF8" />
+                <item android:offset="0.48" android:color="#6366F1" />
+                <item android:offset="1.0" android:color="#312E81" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Deep recessed inner dial face -->
+    <path
+        android:pathData="M54,36.5 A17.5,17.5 0 1,0 54,71.5 A17.5,17.5 0 1,0 54,36.5 Z"
+        android:fillColor="#0D1122"
+        android:fillAlpha="0.82" />
+    <!-- Subtle inner metallic rim highlight -->
+    <path
+        android:pathData="M54,36.5 A17.5,17.5 0 1,0 54,71.5 A17.5,17.5 0 1,0 54,36.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.18"
+        android:strokeWidth="1.2" />
+    <!-- 4 crisp cardinal dial ticks -->
+    <path android:pathData="M54,39.8 V42.6" android:strokeColor="#FFFFFF" android:strokeAlpha="0.95" android:strokeWidth="2.4" android:strokeLineCap="round" />
+    <path android:pathData="M54,65.4 V68.2" android:strokeColor="#FFFFFF" android:strokeAlpha="0.55" android:strokeWidth="2.2" android:strokeLineCap="round" />
+    <path android:pathData="M39.8,54 H42.6" android:strokeColor="#FFFFFF" android:strokeAlpha="0.55" android:strokeWidth="2.2" android:strokeLineCap="round" />
+    <path android:pathData="M65.4,54 H68.2" android:strokeColor="#FFFFFF" android:strokeAlpha="0.55" android:strokeWidth="2.2" android:strokeLineCap="round" />
+    <!-- Crisp white 10:10 sculpted watch hands -->
+    <path
+        android:pathData="M54,54 L46.2,47.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,54 L63.2,44.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+    <!-- Subtle Q-tail accent sweep at 4:30 -->
+    <path
+        android:pathData="M64.5,64.5 L72.5,72.5"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.4"
+        android:strokeLineCap="round" />
+    <!-- Center pinion -->
+    <path
+        android:pathData="M54,50.8 A3.2,3.2 0 1,0 54,57.2 A3.2,3.2 0 1,0 54,50.8 Z"
+        android:fillColor="#FDE68A" />
+</vector>

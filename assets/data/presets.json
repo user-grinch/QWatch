@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ember",
+    "name": "Midnight Ember",
+    "bg": "#060608",
+    "bg2": "#1c0e08",
+    "accent": "#ff7a2f",
+    "primary": "#ffffff",
+    "secondary": "#c8c2bd",
+    "muted": "#6e625a",
+    "tags": [
+      "amoled",
+      "warm"
+    ]
+  },
+  {
+    "id": "cyber_mint",
+    "name": "Cyber Mint",
+    "bg": "#040b0a",
+    "bg2": "#0a221d",
+    "accent": "#2ee8a5",
+    "primary": "#f4fffb",
+    "secondary": "#9ed8c5",
+    "muted": "#467063",
+    "tags": [
+      "amoled",
+      "sport"
+    ]
+  },
+  {
+    "id": "tokyo_neon",
+    "name": "Tokyo Neon",
+    "bg": "#080512",
+    "bg2": "#1c0a2e",
+    "accent": "#ff2e93",
+    "primary": "#ffffff",
+    "secondary": "#5eead4",
+    "muted": "#7c5c9c",
+    "tags": [
+      "neon",
+      "bold"
+    ]
+  },
+  {
+    "id": "obsidian_gold",
+    "name": "Obsidian Gold",
+    "bg": "#070709",
+    "bg2": "#1a160c",
+    "accent": "#e5b84b",
+    "primary": "#faf6eb",
+    "secondary": "#c7ba97",
+    "muted": "#6b624b",
+    "tags": [
+      "luxury",
+      "classic"
+    ]
+  },
+  {
+    "id": "nord_frost",
+    "name": "Nord Frost",
+    "bg": "#0b111a",
+    "bg2": "#172638",
+    "accent": "#6ec1ff",
+    "primary": "#f0f7ff",
+    "secondary": "#9fb9d4",
+    "muted": "#506a85",
+    "tags": [
+      "cool",
+      "minimal"
+    ]
+  },
+  {
+    "id": "crimson_pulse",
+    "name": "Crimson Pulse",
+    "bg": "#090406",
+    "bg2": "#240810",
+    "accent": "#ff3b5c",
+    "primary": "#ffffff",
+    "secondary": "#e0adb7",
+    "muted": "#784852",
+    "tags": [
+      "sport",
+      "bold"
+    ]
+  },
+  {
+    "id": "electric_lime",
+    "name": "Volt Runner",
+    "bg": "#060804",
+    "bg2": "#151f08",
+    "accent": "#c8ff2e",
+    "primary": "#ffffff",
+    "secondary": "#b7cc89",
+    "muted": "#5c6943",
+    "tags": [
+      "sport",
+      "running"
+    ]
+  },
+  {
+    "id": "cobalt_pro",
+    "name": "Cobalt Pro",
+    "bg": "#050914",
+    "bg2": "#0e1d40",
+    "accent": "#3b82f6",
+    "primary": "#f8fafc",
+    "secondary": "#93c5fd",
+    "muted": "#475d87",
+    "tags": [
+      "modern",
+      "cool"
+    ]
+  },
+  {
+    "id": "sunset_coral",
+    "name": "Sunset Coral",
+    "bg": "#12080d",
+    "bg2": "#2e1220",
+    "accent": "#ff6b6b",
+    "primary": "#fff5f5",
+    "secondary": "#ffbe76",
+    "muted": "#8a5a68",
+    "tags": [
+      "warm",
+      "gradient"
+    ]
+  },
+  {
+    "id": "forest_sage",
+    "name": "Forest Sage",
+    "bg": "#060d08",
+    "bg2": "#112418",
+    "accent": "#6ee7b7",
+    "primary": "#f0fdf4",
+    "secondary": "#a7f3d0",
+    "muted": "#4d7861",
+    "tags": [
+      "nature",
+      "calm"
+    ]
+  },
+  {
+    "id": "lavender_dusk",
+    "name": "Lavender Dusk",
+    "bg": "#0b0814",
+    "bg2": "#211638",
+    "accent": "#c084fc",
+    "primary": "#faf5ff",
+    "secondary": "#d8b4fe",
+    "muted": "#6e558a",
+    "tags": [
+      "calm",
+      "gradient"
+    ]
+  },
+  {
+    "id": "titanium_mono",
+    "name": "Titanium Mono",
+    "bg": "#050506",
+    "bg2": "#17181c",
+    "accent": "#e4e4e7",
+    "primary": "#ffffff",
+    "secondary": "#a1a1aa",
+    "muted": "#52525b",
+    "tags": [
+      "minimal",
+      "amoled"
+    ]
+  },
+  {
+    "id": "solar_amber",
+    "name": "Solar Amber",
+    "bg": "#0c0802",
+    "bg2": "#261a05",
+    "accent": "#f59e0b",
+    "primary": "#fffbeb",
+    "secondary": "#fcd34d",
+    "muted": "#806431",
+    "tags": [
+      "warm",
+      "retro"
+    ]
+  },
+  {
+    "id": "ocean_deep",
+    "name": "Ocean Deep",
+    "bg": "#030b12",
+    "bg2": "#07263d",
+    "accent": "#06b6d4",
+    "primary": "#ecfeff",
+    "secondary": "#67e8f9",
+    "muted": "#366c7d",
+    "tags": [
+      "cool",
+      "sport"
+    ]
+  },
+  {
+    "id": "rose_quartz",
+    "name": "Rose Quartz",
+    "bg": "#12090d",
+    "bg2": "#29141f",
+    "accent": "#f472b6",
+    "primary": "#fdf2f8",
+    "secondary": "#fbcfe8",
+    "muted": "#85526b",
+    "tags": [
+      "soft",
+      "luxury"
+    ]
+  },
+  {
+    "id": "vaporwave",
+    "name": "Vaporwave",
+    "bg": "#0c051c",
+    "bg2": "#1a0c38",
+    "accent": "#00f5d4",
+    "primary": "#ff70a6",
+    "secondary": "#fee440",
+    "muted": "#6c539e",
+    "tags": [
+      "neon",
+      "retro"
+    ]
+  },
+  {
+    "id": "emerald_luxe",
+    "name": "Emerald Luxe",
+    "bg": "#040d09",
+    "bg2": "#09261b",
+    "accent": "#10b981",
+    "primary": "#ecfdf5",
+    "secondary": "#fbbf24",
+    "muted": "#3e6e5c",
+    "tags": [
+      "luxury",
+      "nature"
+    ]
+  },
+  {
+    "id": "arctic_white",
+    "name": "Arctic Light",
+    "bg": "#e8edf3",
+    "bg2": "#cbd5e1",
+    "accent": "#2563eb",
+    "primary": "#0f172a",
+    "secondary": "#334155",
+    "muted": "#64748b",
+    "tags": [
+      "light",
+      "clean"
+    ]
+  },
+  {
+    "id": "terracotta",
+    "name": "Terracotta",
+    "bg": "#120a07",
+    "bg2": "#2b1710",
+    "accent": "#ea580c",
+    "primary": "#fff7ed",
+    "secondary": "#fdba74",
+    "muted": "#7c5442",
+    "tags": [
+      "warm",
+      "earth"
+    ]
+  },
+  {
+    "id": "matrix_green",
+    "name": "Terminal Phosphor",
+    "bg": "#020802",
+    "bg2": "#061c06",
+    "accent": "#22c55e",
+    "primary": "#4ade80",
+    "secondary": "#86efac",
+    "muted": "#2d663f",
+    "tags": [
+      "retro",
+      "mono"
+    ]
+  },
+  {
+    "id": "apple_ultra",
+    "name": "Ultra International",
+    "bg": "#000000",
+    "bg2": "#1c120a",
+    "accent": "#ff5a1f",
+    "primary": "#ffffff",
+    "secondary": "#ff9f43",
+    "muted": "#737373",
+    "tags": [
+      "amoled",
+      "sport",
+      "modern"
+    ]
+  },
+  {
+    "id": "material_sage",
+    "name": "Material You Sage",
+    "bg": "#0e1511",
+    "bg2": "#1d2b22",
+    "accent": "#a6e3a1",
+    "primary": "#e9f5e8",
+    "secondary": "#f9e2af",
+    "muted": "#6c8773",
+    "tags": [
+      "calm",
+      "minimal"
+    ]
+  },
+  {
+    "id": "pixel_porcelain",
+    "name": "Porcelain Slate",
+    "bg": "#111216",
+    "bg2": "#232530",
+    "accent": "#8ab4f8",
+    "primary": "#f8f9fa",
+    "secondary": "#f6aea9",
+    "muted": "#7b8091",
+    "tags": [
+      "minimal",
+      "cool"
+    ]
+  },
+  {
+    "id": "galaxy_titanium",
+    "name": "Titanium Graphite",
+    "bg": "#07090d",
+    "bg2": "#18202c",
+    "accent": "#38bdf8",
+    "primary": "#f8fafc",
+    "secondary": "#fb923c",
+    "muted": "#64748b",
+    "tags": [
+      "modern",
+      "sport",
+      "modular"
+    ]
+  },
+  {
+    "id": "hyperos_cobalt",
+    "name": "Cobalt Electric",
+    "bg": "#05070f",
+    "bg2": "#121b38",
+    "accent": "#ff6900",
+    "primary": "#ffffff",
+    "secondary": "#60a5fa",
+    "muted": "#6b7899",
+    "tags": [
+      "modern",
+      "bold",
+      "sport"
+    ]
+  },
+  {
+    "id": "nothing_red",
+    "name": "Mono Red Dot",
+    "bg": "#000000",
+    "bg2": "#141414",
+    "accent": "#ff2a2a",
+    "primary": "#ffffff",
+    "secondary": "#b5b5b5",
+    "muted": "#666666",
+    "tags": [
+      "minimal",
+      "mono",
+      "amoled"
+    ]
+  },
+  {
+    "id": "casio_olive",
+    "name": "Retro Olive LCD",
+    "bg": "#141c13",
+    "bg2": "#223020",
+    "accent": "#a3e635",
+    "primary": "#d9f99d",
+    "secondary": "#bef264",
+    "muted": "#5c7a57",
+    "tags": [
+      "retro",
+      "classic"
+    ]
+  },
+  {
+    "id": "wayfinder_night",
+    "name": "Compass Night Red",
+    "bg": "#000000",
+    "bg2": "#180404",
+    "accent": "#ff2d20",
+    "primary": "#ff3b30",
+    "secondary": "#b82018",
+    "muted": "#6e1410",
+    "tags": [
+      "amoled",
+      "modern",
+      "sport"
+    ]
+  },
+  {
+    "id": "huawei_voyage",
+    "name": "Voyage Sapphire",
+    "bg": "#030b1a",
+    "bg2": "#0a254d",
+    "accent": "#38bdf8",
+    "primary": "#f1f5f9",
+    "secondary": "#93c5fd",
+    "muted": "#4b6a94",
+    "tags": [
+      "luxury",
+      "cool"
+    ]
+  },
+  {
+    "id": "huawei_geometria",
+    "name": "Emerald Geometria",
+    "bg": "#030d09",
+    "bg2": "#0b2e1f",
+    "accent": "#10b981",
+    "primary": "#ecfdf5",
+    "secondary": "#d4af37",
+    "muted": "#3f6e5b",
+    "tags": [
+      "luxury",
+      "nature"
+    ]
+  },
+  {
+    "id": "oneplus_crimson",
+    "name": "Crimson Horizon",
+    "bg": "#000000",
+    "bg2": "#1a0408",
+    "accent": "#eb0028",
+    "primary": "#ffffff",
+    "secondary": "#d4d4d8",
+    "muted": "#71717a",
+    "tags": [
+      "amoled",
+      "bold",
+      "horizon"
+    ]
+  },
+  {
+    "id": "garmin_tactix",
+    "name": "Tactical Stealth",
+    "bg": "#060806",
+    "bg2": "#141b12",
+    "accent": "#84cc16",
+    "primary": "#f4f6f0",
+    "secondary": "#f59e0b",
+    "muted": "#5a6654",
+    "tags": [
+      "sport",
+      "tactical",
+      "amoled"
+    ]
+  },
+  {
+    "id": "cmf_orange",
+    "name": "Signal Orange",
+    "bg": "#0a0a0a",
+    "bg2": "#1c1410",
+    "accent": "#ff4f00",
+    "primary": "#ffffff",
+    "secondary": "#a1a1aa",
+    "muted": "#666666",
+    "tags": [
+      "minimal",
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "id": "amazfit_sand",
+    "name": "Desert Trail Sand",
+    "bg": "#0d0b08",
+    "bg2": "#241d14",
+    "accent": "#f59e0b",
+    "primary": "#fef3c7",
+    "secondary": "#d6b88d",
+    "muted": "#78664e",
+    "tags": [
+      "sport",
+      "outdoor",
+      "warm"
+    ]
+  },
+  {
+    "id": "bauhaus_ivory",
+    "name": "Bauhaus Ivory",
+    "bg": "#f3efe6",
+    "bg2": "#e2dacb",
+    "accent": "#d9381e",
+    "primary": "#18181b",
+    "secondary": "#52525b",
+    "muted": "#71717a",
+    "tags": [
+      "light",
+      "classic",
+      "minimal"
+    ]
+  }
+]

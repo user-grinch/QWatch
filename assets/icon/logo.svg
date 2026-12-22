@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="8" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2442"/>
+      <stop offset="55%" stop-color="#111528"/>
+      <stop offset="100%" stop-color="#080A14"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="24" y1="24" x2="84" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="104" height="104" rx="26" fill="url(#bg)"/>
+  <circle cx="54" cy="54" r="37" fill="#6366F1" fill-opacity="0.22"/>
+  <circle cx="54" cy="56.5" r="30" fill="#000000" fill-opacity="0.42"/>
+  <circle cx="54" cy="54" r="30" fill="url(#ring)"/>
+  <circle cx="54" cy="54" r="22.5" fill="#0D1122" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.4"/>
+  <line x1="54" y1="35.5" x2="54" y2="39.2" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="3" stroke-linecap="round"/>
+  <line x1="54" y1="68.8" x2="54" y2="72.5" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="35.5" y1="54" x2="39.2" y2="54" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="68.8" y1="54" x2="72.5" y2="54" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="54" y1="54" x2="44.2" y2="45.6" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round"/>
+  <line x1="54" y1="54" x2="65.8" y2="42.2" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>
+  <line x1="68" y1="68" x2="78.5" y2="78.5" stroke="#38BDF8" stroke-width="5.4" stroke-linecap="round"/>
+  <circle cx="54" cy="54" r="4" fill="#FDE68A"/>
+</svg>
